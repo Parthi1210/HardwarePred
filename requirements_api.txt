@@ -1,0 +1,29 @@
+# API Requirements
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+pydantic==2.5.0
+python-multipart==0.0.6
+requests==2.31.0
+
+# Dashboard Requirements
+streamlit==1.28.1
+plotly==5.17.0
+
+# ML Requirements
+scikit-learn==1.3.2
+pandas==2.1.3
+numpy==1.26.2
+xgboost==2.0.2
+lightgbm==4.1.0
+catboost==1.2.2
+
+# Explainability
+shap==0.43.0
+
+# Monitoring
+mlflow==2.8.1
+evidently==0.4.8
+
+# Utilities
+python-dotenv==1.0.0
+pytest==7.4.3
